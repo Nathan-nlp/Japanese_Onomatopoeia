@@ -11,3 +11,4 @@ models/
 
 # Raw participant-level data must stay outside the repository
 data/raw/
+data/derived/

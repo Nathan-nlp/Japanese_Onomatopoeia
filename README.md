@@ -11,6 +11,8 @@
 - `02_phonological_ridge_baseline.ipynb`：用于理解流程的初步实验。
 - `03_model_a_formal_phonological_ridge.ipynb`：用于论文的正式流程，包含词族隔离、20 个固定种子、分维度调参、置信区间和成对检验。
 
+下一阶段的假名字符基准已经运行，日语预训练模型 B（冻结表示加 Ridge）和组合模型 C（表示加音韵特征）已有可复现脚本。当前机器无法下载模型依赖和权重，因此 B、C 还没有正式结果。方法与运行步骤见 `docs/model_bc_next_stage.md`。
+
 ## 数据范围
 
 - 主文件保留510个词，方便追踪数据质量问题。
